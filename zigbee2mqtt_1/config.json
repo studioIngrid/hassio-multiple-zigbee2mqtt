@@ -1,6 +1,6 @@
 {
   "name": "Zigbee2MQTT 1",
-  "version": "2.14.2-1",
+  "version": "2.14.3-1",
   "slug": "zigbee2mqtt_1",
   "description": "Use your ZigBee devices without the vendor's bridge or gateway",
   "breaking_versions": [
@@ -34,7 +34,7 @@
       "path": "/config"
     },
     {
-      "type": "addon_config",
+      "type": "app_config",
       "read_only": false,
       "path": "/addon_config"
     },
